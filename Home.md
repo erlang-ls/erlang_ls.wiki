@@ -1,3 +1,7 @@
+# erlang_ls
+
+An Erlang server implementing Microsoft's Language Server Protocol 3.0.
+
 ## Rationale
 
 The Erlang community is, at the time of this writing, quite small when
